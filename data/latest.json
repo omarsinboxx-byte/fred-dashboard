@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-03T14:32:16Z",
+  "updated_utc": "2026-12-04T20:21:02Z",
   "source": "Federal Reserve Bank of St. Louis (FRED)",
   "series": {
     "DFF": {
@@ -7,14 +7,10 @@
       "name": "Effective Fed Funds Rate",
       "unit": "%",
       "group": "rates",
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "latest_value": 3.89,
       "prev_value": 3.89,
       "history": [
-        {
-          "date": "2026-03-17",
-          "value": 3.64
-        },
         {
           "date": "2026-03-18",
           "value": 3.64
@@ -1050,6 +1046,10 @@
         {
           "date": "2026-12-01",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.89
         }
       ]
     },
@@ -1058,14 +1058,10 @@
       "name": "2-Year Treasury Yield",
       "unit": "%",
       "group": "rates",
-      "latest_date": "2026-12-01",
-      "latest_value": 4.84,
-      "prev_value": 4.74,
+      "latest_date": "2026-12-02",
+      "latest_value": 4.86,
+      "prev_value": 4.84,
       "history": [
-        {
-          "date": "2025-11-17",
-          "value": 3.6
-        },
         {
           "date": "2025-11-18",
           "value": 3.58
@@ -2101,6 +2097,10 @@
         {
           "date": "2026-12-01",
           "value": 4.84
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.86
         }
       ]
     },
@@ -2109,14 +2109,10 @@
       "name": "10-Year Treasury Yield",
       "unit": "%",
       "group": "rates",
-      "latest_date": "2026-12-01",
-      "latest_value": 5.06,
-      "prev_value": 4.93,
+      "latest_date": "2026-12-02",
+      "latest_value": 5.07,
+      "prev_value": 5.06,
       "history": [
-        {
-          "date": "2025-11-17",
-          "value": 4.13
-        },
         {
           "date": "2025-11-18",
           "value": 4.12
@@ -3152,6 +3148,10 @@
         {
           "date": "2026-12-01",
           "value": 5.06
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.07
         }
       ]
     },
@@ -3160,14 +3160,10 @@
       "name": "10Y-2Y Treasury Spread",
       "unit": "pp",
       "group": "rates",
-      "latest_date": "2026-12-02",
-      "latest_value": 0.21,
-      "prev_value": 0.22,
+      "latest_date": "2026-12-03",
+      "latest_value": 0.22,
+      "prev_value": 0.21,
       "history": [
-        {
-          "date": "2025-11-18",
-          "value": 0.54
-        },
         {
           "date": "2025-11-19",
           "value": 0.55
@@ -4203,6 +4199,10 @@
         {
           "date": "2026-12-02",
           "value": 0.21
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.22
         }
       ]
     },
@@ -4521,14 +4521,10 @@
       "name": "Unemployment Rate",
       "unit": "%",
       "group": "labor",
-      "latest_date": "2026-10-01",
-      "latest_value": 4.1,
-      "prev_value": 4.2,
+      "latest_date": "2026-11-01",
+      "latest_value": 4.0,
+      "prev_value": 4.1,
       "history": [
-        {
-          "date": "2023-10-01",
-          "value": 3.9
-        },
         {
           "date": "2023-11-01",
           "value": 3.7
@@ -4668,6 +4664,10 @@
         {
           "date": "2026-10-01",
           "value": 4.1
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4.0
         }
       ]
     },
@@ -4676,14 +4676,10 @@
       "name": "Nonfarm Payrolls (MoM)",
       "unit": "K jobs",
       "group": "labor",
-      "latest_date": "2026-10-01",
-      "latest_value": 165.0,
-      "prev_value": 60.0,
+      "latest_date": "2026-11-01",
+      "latest_value": -6.0,
+      "prev_value": 144.0,
       "history": [
-        {
-          "date": "2023-11-01",
-          "value": 127.0
-        },
         {
           "date": "2023-12-01",
           "value": 154.0
@@ -4818,11 +4814,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 60.0
+          "value": 3.0
         },
         {
           "date": "2026-10-01",
-          "value": 165.0
+          "value": 144.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": -6.0
         }
       ]
     },
@@ -4831,14 +4831,10 @@
       "name": "Initial Jobless Claims",
       "unit": "claims",
       "group": "labor",
-      "latest_date": "2026-11-21",
-      "latest_value": 189000.0,
-      "prev_value": 202000.0,
+      "latest_date": "2026-11-28",
+      "latest_value": 181000.0,
+      "prev_value": 191000.0,
       "history": [
-        {
-          "date": "2025-11-29",
-          "value": 216000.0
-        },
         {
           "date": "2025-12-06",
           "value": 235000.0
@@ -5041,7 +5037,11 @@
         },
         {
           "date": "2026-11-21",
-          "value": 189000.0
+          "value": 191000.0
+        },
+        {
+          "date": "2026-11-28",
+          "value": 181000.0
         }
       ]
     },
@@ -6363,18 +6363,10 @@
       "name": "CBOE Volatility Index",
       "unit": "index",
       "group": "growth",
-      "latest_date": "2026-12-01",
-      "latest_value": 19.26,
-      "prev_value": 21.96,
+      "latest_date": "2026-12-03",
+      "latest_value": 18.46,
+      "prev_value": 18.38,
       "history": [
-        {
-          "date": "2025-11-28",
-          "value": 16.35
-        },
-        {
-          "date": "2025-12-01",
-          "value": 17.24
-        },
         {
           "date": "2025-12-02",
           "value": 16.59
@@ -7406,6 +7398,14 @@
         {
           "date": "2026-12-01",
           "value": 19.26
+        },
+        {
+          "date": "2026-12-02",
+          "value": 18.38
+        },
+        {
+          "date": "2026-12-03",
+          "value": 18.46
         }
       ]
     }
