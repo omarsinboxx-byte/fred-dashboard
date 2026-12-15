@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T05:10:51Z",
+  "updated_utc": "2026-12-15T09:31:32Z",
   "source": "Federal Reserve Bank of St. Louis (FRED)",
   "series": {
     "DFF": {
@@ -7,14 +7,10 @@
       "name": "Effective Fed Funds Rate",
       "unit": "%",
       "group": "rates",
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "latest_value": 4.14,
-      "prev_value": 3.89,
+      "prev_value": 4.14,
       "history": [
-        {
-          "date": "2026-03-26",
-          "value": 3.64
-        },
         {
           "date": "2026-03-27",
           "value": 3.64
@@ -1050,6 +1046,10 @@
         {
           "date": "2026-12-10",
           "value": 4.14
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.14
         }
       ]
     },
@@ -1058,14 +1058,10 @@
       "name": "2-Year Treasury Yield",
       "unit": "%",
       "group": "rates",
-      "latest_date": "2026-12-10",
-      "latest_value": 4.78,
+      "latest_date": "2026-12-11",
+      "latest_value": 4.74,
       "prev_value": 4.78,
       "history": [
-        {
-          "date": "2025-11-26",
-          "value": 3.45
-        },
         {
           "date": "2025-11-28",
           "value": 3.47
@@ -2101,6 +2097,10 @@
         {
           "date": "2026-12-10",
           "value": 4.78
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.74
         }
       ]
     },
@@ -2109,14 +2109,10 @@
       "name": "10-Year Treasury Yield",
       "unit": "%",
       "group": "rates",
-      "latest_date": "2026-12-10",
-      "latest_value": 4.93,
-      "prev_value": 4.92,
+      "latest_date": "2026-12-11",
+      "latest_value": 4.88,
+      "prev_value": 4.93,
       "history": [
-        {
-          "date": "2025-11-26",
-          "value": 4.0
-        },
         {
           "date": "2025-11-28",
           "value": 4.02
@@ -3152,6 +3148,10 @@
         {
           "date": "2026-12-10",
           "value": 4.93
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.88
         }
       ]
     },
@@ -3160,14 +3160,10 @@
       "name": "10Y-2Y Treasury Spread",
       "unit": "pp",
       "group": "rates",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-14",
       "latest_value": 0.14,
-      "prev_value": 0.15,
+      "prev_value": 0.14,
       "history": [
-        {
-          "date": "2025-11-28",
-          "value": 0.55
-        },
         {
           "date": "2025-12-01",
           "value": 0.55
@@ -4202,6 +4198,10 @@
         },
         {
           "date": "2026-12-11",
+          "value": 0.14
+        },
+        {
+          "date": "2026-12-14",
           "value": 0.14
         }
       ]
@@ -5312,30 +5312,10 @@
       "name": "US Dollar Index (Broad)",
       "unit": "index",
       "group": "growth",
-      "latest_date": "2026-12-04",
-      "latest_value": 124.5892,
-      "prev_value": 124.6154,
+      "latest_date": "2026-12-11",
+      "latest_value": 125.1602,
+      "prev_value": 125.2032,
       "history": [
-        {
-          "date": "2025-11-20",
-          "value": 121.6889
-        },
-        {
-          "date": "2025-11-21",
-          "value": 121.8653
-        },
-        {
-          "date": "2025-11-24",
-          "value": 121.9171
-        },
-        {
-          "date": "2025-11-25",
-          "value": 121.6335
-        },
-        {
-          "date": "2025-11-26",
-          "value": 121.2437
-        },
         {
           "date": "2025-11-28",
           "value": 121.0527
@@ -6355,6 +6335,26 @@
         {
           "date": "2026-12-04",
           "value": 124.5892
+        },
+        {
+          "date": "2026-12-07",
+          "value": 124.5827
+        },
+        {
+          "date": "2026-12-08",
+          "value": 124.7366
+        },
+        {
+          "date": "2026-12-09",
+          "value": 124.5577
+        },
+        {
+          "date": "2026-12-10",
+          "value": 125.2032
+        },
+        {
+          "date": "2026-12-11",
+          "value": 125.1602
         }
       ]
     },
@@ -6363,14 +6363,10 @@
       "name": "CBOE Volatility Index",
       "unit": "index",
       "group": "growth",
-      "latest_date": "2026-12-10",
-      "latest_value": 26.23,
-      "prev_value": 20.73,
+      "latest_date": "2026-12-11",
+      "latest_value": 23.25,
+      "prev_value": 26.23,
       "history": [
-        {
-          "date": "2025-12-09",
-          "value": 16.93
-        },
         {
           "date": "2025-12-10",
           "value": 15.77
@@ -7406,6 +7402,10 @@
         {
           "date": "2026-12-10",
           "value": 26.23
+        },
+        {
+          "date": "2026-12-11",
+          "value": 23.25
         }
       ]
     }
