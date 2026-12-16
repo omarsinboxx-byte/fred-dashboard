@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16T05:35:20Z",
+  "updated_utc": "2026-12-16T20:48:12Z",
   "source": "Yahoo Finance (COMEX front-month futures, GC=F / SI=F)",
   "series": {
     "XAUUSD": {
@@ -8,7 +8,7 @@
       "unit": "$/oz",
       "group": "metals",
       "latest_date": "2026-12-16",
-      "latest_value": 3713.0,
+      "latest_value": 3669.1,
       "prev_value": 3738.1,
       "history": [
         {
@@ -1017,7 +1017,7 @@
         },
         {
           "date": "2026-12-16",
-          "value": 3713.0
+          "value": 3669.1
         }
       ]
     },
@@ -1027,7 +1027,7 @@
       "unit": "$/oz",
       "group": "metals",
       "latest_date": "2026-12-16",
-      "latest_value": 42.96,
+      "latest_value": 42.5,
       "prev_value": 42.94,
       "history": [
         {
@@ -2036,7 +2036,7 @@
         },
         {
           "date": "2026-12-16",
-          "value": 42.96
+          "value": 42.5
         }
       ]
     }
