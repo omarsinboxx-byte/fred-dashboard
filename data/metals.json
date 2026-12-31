@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T19:04:30Z",
+  "updated_utc": "2026-12-31T19:32:23Z",
   "source": "Yahoo Finance (COMEX front-month futures, GC=F / SI=F)",
   "series": {
     "XAUUSD": {
@@ -7,14 +7,10 @@
       "name": "Gold (COMEX front month)",
       "unit": "$/oz",
       "group": "metals",
-      "latest_date": "2026-12-30",
-      "latest_value": 3528.6,
-      "prev_value": 3564.2,
+      "latest_date": "2026-12-31",
+      "latest_value": 3590.3,
+      "prev_value": 3533.6,
       "history": [
-        {
-          "date": "2025-12-30",
-          "value": 4386.3
-        },
         {
           "date": "2025-12-31",
           "value": 4341.1
@@ -1017,7 +1013,11 @@
         },
         {
           "date": "2026-12-30",
-          "value": 3528.6
+          "value": 3533.6
+        },
+        {
+          "date": "2026-12-31",
+          "value": 3590.3
         }
       ]
     },
@@ -1026,14 +1026,10 @@
       "name": "Silver (COMEX front month)",
       "unit": "$/oz",
       "group": "metals",
-      "latest_date": "2026-12-30",
-      "latest_value": 40.49,
-      "prev_value": 41.13,
+      "latest_date": "2026-12-31",
+      "latest_value": 42.65,
+      "prev_value": 40.27,
       "history": [
-        {
-          "date": "2025-12-30",
-          "value": 77.37
-        },
         {
           "date": "2025-12-31",
           "value": 70.13
@@ -2036,7 +2032,11 @@
         },
         {
           "date": "2026-12-30",
-          "value": 40.49
+          "value": 40.27
+        },
+        {
+          "date": "2026-12-31",
+          "value": 42.65
         }
       ]
     }
